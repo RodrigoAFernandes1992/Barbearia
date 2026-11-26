@@ -15,6 +15,11 @@ const vazia = document.querySelector("#vazia");
 const buscar = document.querySelector("#buscar");
 const procurar = document.querySelector("#procurar");
 
+setTimeout(() => {
+  localStorage.clear();
+  window.location.href='../Login/index.html';
+}, 2000);
+
 window.addEventListener("load", async () => {
   const resposta = await fetch("http://localhost:3000/preenchimento");
   const lista = await resposta.json();
